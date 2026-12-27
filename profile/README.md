@@ -103,10 +103,10 @@ A cutting‑edge tech org pushing boundaries in **pentesting**, **tooling**, dan
 <!--ORG_STATS_START-->
 - 🔭 **Total Proyek Publik**: 12
 - 👥 **Jumlah Anggota**: 9
-- 🌟 **Total Bintang di Semua Proyek**: 101
+- 🌟 **Total Bintang di Semua Proyek**: 102
 
 ### 🚀 Top 3 Repositori dengan Bintang Terbanyak:
-- [Trust-YourCam](https://github.com/ViewTechOrg/Trust-YourCam) — ⭐ 44
+- [Trust-YourCam](https://github.com/ViewTechOrg/Trust-YourCam) — ⭐ 45
 - [Crack-IG](https://github.com/ViewTechOrg/Crack-IG) — ⭐ 26
 - [python-obfuscate](https://github.com/ViewTechOrg/python-obfuscate) — ⭐ 6
 <!--ORG_STATS_END-->
